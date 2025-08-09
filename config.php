@@ -1,9 +1,9 @@
 <?php
 // Configurações do banco de dados
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'desperta');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_NAME', 'platafo5_desperta');
+define('DB_USER', 'platafo5_desperta');
+define('DB_PASS', 'Traffego444#');
 
 // Configurações da EfiPay
 define('EFI_CLIENT_ID', 'Client_Id_69b6f548a62cf4ac775464356f7404594c475ed6');
