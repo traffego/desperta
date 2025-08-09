@@ -23,10 +23,10 @@ define('MODO_OFFLINE', true); // Simular PIX sem conectar com API (apenas para t
 // Configurações do evento
 define('EVENTO_NOME', 'XV Desperta tu que dormes');
 define('EVENTO_VALOR', 5.00);
-define('WEBHOOK_URL', 'https://localhost/desperta/webhook.php');
+define('WEBHOOK_URL', 'https://desperta.traffego.agency/webhook.php');
 
 // Configurações gerais
-define('SITE_URL', 'http://localhost/desperta');
+define('SITE_URL', 'http://desperta.traffego.agency');
 
 // Conexão com o banco de dados
 function getConnection() {
